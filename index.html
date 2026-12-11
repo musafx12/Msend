@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#1769df">
+
+  <title>MSEND - Your Money, Your Control</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header class="header">
+
+    <div class="logo">M</div>
+
+    <h1>MSEND</h1>
+
+    <button class="profile">👤</button>
+
+  </header>
+
+  <main class="container">
+
+    <section class="balance-card">
+
+      <p>Total wallet balance</p>
+
+      <h2 id="balance">₦0.00</h2>
+
+      <span>Demo wallet</span>
+
+    </section>
+
+    <section class="actions">
+
+      <button onclick="showMessage('Add Money')">
+
+        💰<span>Add Money</span>
+
+      </button>
+
+      <button onclick="showMessage('Transfer')">
+
+        ↗️<span>Transfer</span>
+
+      </button>
+
+      <button onclick="showMessage('Airtime')">
+
+        📱<span>Airtime</span>
+
+      </button>
+
+      <button onclick="showMessage('Data')">
+
+        🌐<span>Buy Data</span>
+
+      </button>
+
+    </section>
+
+    <section class="services">
+
+      <h3>More services</h3>
+
+      <button onclick="showMessage('Electricity')">⚡ Electricity</button>
+
+      <button onclick="showMessage('TV Subscription')">📺 TV Subscription</button>
+
+      <button onclick="showMessage('Transaction History')">📋 Transaction History</button>
+
+    </section>
+
+    <section class="transactions">
+
+      <h3>Recent transactions</h3>
+
+      <p>No transactions yet.</p>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <p>MSEND © 2026</p>
+
+    <small>Prototype version 1.0 · Demo only</small>
+
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
