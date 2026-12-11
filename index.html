@@ -18,12 +18,17 @@
 
 </head>
 
-<body><script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js")
-      .catch(error => console.error(error));
-  });
+<
+<div style="text-align:center; padding:20px;">
+  <a href="signup.html" style="background:#1769df;color:white;padding:13px 20px;border-radius:10px;text-decoration:none;margin:5px;display:inline-block;">
+    Create Account
+  </a>
+
+  <a href="login.html" style="background:#eef4ff;color:#1769df;padding:13px 20px;border-radius:10px;text-decoration:none;margin:5px;display:inline-block;">
+    Login
+  </a>
+</div>
+
 }
 </script>
 
