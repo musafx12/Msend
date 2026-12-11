@@ -1,0 +1,19 @@
+
+{
+  "name": "MSEND",
+  "short_name": "MSEND",
+  "description": "Your money, your control.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6fc",
+  "theme_color": "#1769df",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
