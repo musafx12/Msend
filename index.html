@@ -6,8 +6,10 @@
 
   <meta charset="UTF-8">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <<meta name="viewport" content="width=device-width, initial-scale=1.0>>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1769df">
   <meta name="theme-color" content="#1769df">
 
   <title>MSEND - Your Money, Your Control</title>
@@ -16,7 +18,14 @@
 
 </head>
 
-<body>
+<body><script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.error(error));
+  });
+}
+</script>
 
   <header class="header">
 
