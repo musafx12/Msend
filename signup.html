@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1769df">
+<title>Join MSEND</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px 18px;
+  background: #f2f6fc;
+  font-family: Arial, sans-serif;
+  color: #17243a;
+}
+
+.container {
+  max-width: 420px;
+  margin: 25px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.logo {
+  background: #1769df;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+h1 {
+  color: #1769df;
+  margin-bottom: 8px;
+}
+
+p {
+  color: #8290a5;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+label {
+  display: block;
+  margin-top: 17px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 7px;
+  border: 1px solid #dce4ef;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 23px;
+  border: none;
+  border-radius: 11px;
+  background: #1769df;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.login {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+a {
+  color: #1769df;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="logo">M</div>
+
+<h1>Create your MSEND account</h1>
+<p>Join MSEND and explore our digital wallet experience.</p>
+
+<form id="signupForm">
+
+<label>Full name</label>
+<input type="text" id="fullname"
+placeholder="Enter your full name" required>
+
+<label>Email address</label>
+<input type="email" id="email"
+placeholder="Enter your email" required>
+
+<label>Phone number</label>
+<input type="tel" id="phone"
+placeholder="08012345678" required>
+
+<label>Password</label>
+<input type="password" id="password"
+placeholder="Create a password" minlength="8" required>
+
+<label>Confirm password</label>
+<input type="password" id="confirm"
+placeholder="Confirm your password" minlength="8" required>
+
+<button type="submit">Create account</button>
+
+</form>
+
+<div id="message" role="status"></div>
+
+<div class="login">
+Already have an account?
+<a href="login.html">Log in</a>
+</div>
+
+</div>
+
+<script>
+document.getElementById("signupForm")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const password =
+    document.getElementById("password").value;
+
+  const confirm =
+    document.getElementById("confirm").value;
+
+  const message =
+    document.getElementById("message");
+
+  if (password !== confirm) {
+    message.style.color = "red";
+    message.textContent = "Passwords do not match.";
+    return;
+  }
+
+  message.style.color = "#1769df";
+  message.textContent =
+    "Demo only: account creation is not connected yet.";
+});
+</script>
+
+</body>
+</html>
