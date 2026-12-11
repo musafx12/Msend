@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1769df">
+<title>Login - MSEND</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 25px 18px;
+  background: #f2f6fc;
+  font-family: Arial, sans-serif;
+  color: #17243a;
+}
+.container {
+  max-width: 420px;
+  margin: 45px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+}
+.logo {
+  background: #1769df;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+h1 { color: #1769df; }
+p { color: #8290a5; font-size: 14px; line-height: 1.5; }
+label {
+  display: block;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 7px;
+  border: 1px solid #dce4ef;
+  border-radius: 10px;
+  font-size: 15px;
+}
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 23px;
+  border: none;
+  border-radius: 11px;
+  background: #1769df;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+.links {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+a { color: #1769df; text-decoration: none; font-weight: bold; }
+#message { margin-top: 15px; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="logo">M</div>
+  <h1>Welcome back</h1>
+  <p>Log in to your MSEND account.</p>
+
+  <form id="loginForm">
+    <label>Email address</label>
+    <input type="email" id="email" placeholder="Enter your email" required>
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter your password" required>
+
+    <button type="submit">Log in</button>
+  </form>
+
+  <div id="message" role="status"></div>
+
+  <div class="links">
+    Don't have an account? <a href="signup.html">Sign up</a>
+    <br><br>
+    <a href="index.html">Back to home</a>
+  </div>
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  document.getElementById("message").style.color = "#1769df";
+  document.getElementById("message").textContent =
+    "Demo only: login is not connected to a secure account system yet.";
+});
+</script>
+</body>
+</html>
